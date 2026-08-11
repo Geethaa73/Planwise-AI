@@ -22,19 +22,6 @@ PlanWise AI is an end-to-end demo application for the company requirement: a con
 - Responsive desktop/tablet/mobile UI
 - FastAPI backend + SQLite database
 
-## Company requirement mapping
-
-| Requirement | Implementation |
-|---|---|
-| Ask relevant questions | Team size, budget, usage, goal, support |
-| Recommend a plan | Weighted rule-based scoring engine |
-| Explain recommendation | Budget/team/usage/goal/support reasons |
-| Rule-based/simple AI | Deterministic recommendation service |
-| Simulated plans | Starter, Growth, Pro, Business |
-| LLM bonus | Optional OpenAI-compatible chat integration |
-| Plan comparison bonus | `/plans` page |
-| Upgrade suggestions bonus | Recommendation result + chatbot |
-
 ## Tech stack
 
 Frontend: React, Vite, React Router, Lucide React, CSS
@@ -100,20 +87,6 @@ npm run dev
 
 Open: http://localhost:5173
 
-## Optional LLM
-
-The application works without an API key using the local deterministic chatbot fallback.
-
-To enable an OpenAI-compatible LLM, edit `backend/.env`:
-
-```env
-LLM_ENABLED=true
-OPENAI_API_KEY=your_key_here
-OPENAI_MODEL=gpt-4o-mini
-```
-
-Do not commit `.env` or API keys to GitHub.
-
 ## Simulated pricing
 
 - Starter — $9/month
@@ -135,7 +108,3 @@ These prices/features are simulated for the project demonstration.
 8. Open **Plans** for comparison.
 9. Open **Profile** to show account information.
 10. Toggle light/dark mode.
-
-## Production note
-
-This is designed as a 6-hour academic/company demo. The authentication uses a simple demo token flow and SHA-256 password hashing. Production deployment should replace this with a mature authentication system, secure sessions/JWTs, secure cookies, password reset, email verification, rate limiting, CSRF protection and stronger password hashing such as Argon2/bcrypt.
