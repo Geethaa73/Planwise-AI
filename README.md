@@ -1,6 +1,6 @@
 # PlanWise AI — Plan Recommendation Assistant (Pricing Bot)
 
-PlanWise AI is an end-to-end demo application for the company requirement: a conversational assistant that asks about user needs, recommends the most suitable simulated pricing plan, and clearly explains the recommendation.
+PlanWise AI  a conversational assistant that asks about user needs, recommends the most suitable simulated pricing plan, and clearly explains the recommendation.
 
 ## Included features
 
